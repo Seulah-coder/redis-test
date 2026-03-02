@@ -1,0 +1,30 @@
+{
+  "name": "redis-test",
+  "version": "1.0.0",
+  "description": "Redis 전체 자료구조 테스트 프로젝트",
+  "type": "module",
+  "scripts": {
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "example:string": "tsx src/01-string/example.ts",
+    "example:list": "tsx src/02-list/example.ts",
+    "example:set": "tsx src/03-set/example.ts",
+    "example:sorted-set": "tsx src/04-sorted-set/example.ts",
+    "example:hash": "tsx src/05-hash/example.ts",
+    "example:hyperloglog": "tsx src/06-hyperloglog/example.ts",
+    "example:bitmap": "tsx src/07-bitmap/example.ts",
+    "example:bitfield": "tsx src/08-bitfield/example.ts",
+    "example:stream": "tsx src/09-stream/example.ts",
+    "example:pubsub": "tsx src/10-pubsub/example.ts",
+    "example:geospatial": "tsx src/11-geospatial/example.ts",
+    "example:transaction-lua": "tsx src/12-transaction-lua/example.ts"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.0",
+    "tsx": "^4.19.0",
+    "vitest": "^3.0.0"
+  },
+  "dependencies": {
+    "ioredis": "^5.4.0"
+  }
+}
